@@ -1,3 +1,5 @@
+SELECT * From tb_pessoa
+
 --projeção
 --INSERT INTO tb_pessoa
 --(nome, fone, email)
